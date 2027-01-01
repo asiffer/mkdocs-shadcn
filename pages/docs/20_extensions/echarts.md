@@ -36,7 +36,7 @@ Currently, the extension does not support dark mode.
 
 
 !!! warning "Important"
-    The `js` config is passed to the `.setOption` method. The extension crops the input so that it keeps the outtermost curly braces (`{` and `}`) and removes what is outside. You can look at the library [API](https://echarts.apache.org/en/option.html). In a nutshell, it removes code outside of the config object. 
+    The `js` config is passed to the `.setOption` method. The extension crops the input so that it keeps the outermost curly braces (`{` and `}`) and removes what is outside. You can look at the library [API](https://echarts.apache.org/en/option.html). In a nutshell, it removes code outside of the config object. 
 
 !!! info "Tip"
     You can either inline all the config within the block or insert snippets from file thanks to the [`pymdownx.snippets` extension](https://facelessuser.github.io/pymdown-extensions/extensions/snippets/).

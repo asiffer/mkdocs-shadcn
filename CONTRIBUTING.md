@@ -20,7 +20,7 @@ Do not use AI just to fill blanks with slop.
 You can use it in many cases without flooding the project:
 
 - reviewing the code
-- making the codebase as homogenous as possible
+- making the codebase as homogeneous as possible
 - creating translations
 - writing tests
 

@@ -94,7 +94,7 @@ You can combine with [admonition](admonition.md) for instance.
 
 ## Extra
 
-Rembember that the theme automatically loads Katex. 
+Remember that the theme automatically loads Katex. 
 Unfortunately Katex does not support all LateX symbols/functions, notably [`\label`](https://katex.org/docs/support_table.html#l) and [`\ref`](https://katex.org/docs/support_table.html#r).
 
 `mkdocs-shadcn` does add this support so that you can label and references across pages. 
