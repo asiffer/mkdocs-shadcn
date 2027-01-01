@@ -97,7 +97,7 @@ new: true
   In versions `<=0.9.10`, `alpha` and `beta` were also supported. **They are still supported** but a warning badge is used instead .
 
 
-The [`show_datetime` theme option](./10_get_started.md#show_datetime-bool) can be overriden per page 
+The [`show_datetime` theme option](./10_get_started.md#show_datetime-bool) can be overridden per page 
 if you want to show/hide the last update date for a specific page.
 
 ```yaml

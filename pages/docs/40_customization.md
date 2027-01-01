@@ -43,11 +43,11 @@ To override the theme, you should then use upper level layers like `components`.
 
 ## Theme configuration
 
-Obvioulsy there are also some [theme options](./15_configuration.md) you can configure to customize the website, like defining the logo, the accent color or the pygments style.
+Obviously there are also some [theme options](./15_configuration.md) you can configure to customize the website, like defining the logo, the accent color or the pygments style.
 
 ## Templates
 
-`mkdocs-shadcn` tries to follow the spirit of `MkDocs` that allows theme templates to be overriden by users. 
+`mkdocs-shadcn` tries to follow the spirit of `MkDocs` that allows theme templates to be overridden by users. 
 
 All the templates are located in [`shadcn/templates`](https://github.com/asiffer/mkdocs-shadcn/tree/master/shadcn/templates). Currently they are organized as follows:
 
@@ -59,7 +59,7 @@ All the templates are located in [`shadcn/templates`](https://github.com/asiffer
 | `external/` | Templates specific plugins/extensions |
 
 !!! warning "Warning"
-    This structure is quite fragile and remain a work in progress. It means that some main templates are likely to be splitted into several partials.
+    This structure is quite fragile and remain a work in progress. It means that some main templates are likely to be split into several partials.
 
 
 You can override a template by declaring a custom directory in the the mkdocs configuration:
